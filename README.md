@@ -64,6 +64,14 @@ Things I built lately. All of them are open source.
       <p>Turns a band's rider into a console preset. Your AI assistant patches, labels and colours the channels and sets the monitor sends before the show.</p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://cyberviber.de"><img src="assets/products/cyberviber.webp" alt="cyberviber: a small white desk display listing Claude Code sessions and their state"></a>
+      <h3><a href="https://cyberviber.de">cyberviber</a></h3>
+      <p><strong>Desk display for Claude Code · MIT</strong></p>
+      <p>A small ESP32 touch screen that lists your running Claude Code sessions and shows which one needs you. Tap a session to bring its terminal to the front.</p>
+    </td>
+  </tr>
 </table>
 
 ## 🎵 Musical Works
