@@ -71,6 +71,12 @@ Things I built lately. All of them are open source.
       <p><strong>Desk display for Claude Code · MIT</strong></p>
       <p>A small ESP32 touch screen that lists your running Claude Code sessions and shows which one needs you. Tap a session to bring its terminal to the front.</p>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://d135-1r43.github.io/moder/"><img src="assets/products/moder.webp" alt="Moder in blackletter over a grainy, photocopied dungeon vault"></a>
+      <h3><a href="https://d135-1r43.github.io/moder/">Moder</a></h3>
+      <p><strong>Dungeon synth instrument (VST3/AU) · AGPL-3.0</strong></p>
+      <p>A lofi instrument that sounds like the tape it was copied from. Strings, organ, choir, bells and drums, with five controls that wear the recording down.</p>
+    </td>
   </tr>
 </table>
 
